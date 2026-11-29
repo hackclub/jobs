@@ -351,6 +351,8 @@ func main() {
 
 	fmt.Println("SSH server running at 0.0.0.0" + sshPort)
 
+	go serveWeb()
+
 	for {
 		nConn, err := listener.Accept()
 		if err != nil {
