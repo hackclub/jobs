@@ -25,6 +25,7 @@ RUN chmod +x entrypoint.sh
 # The SSH server listens on :1337 by default.
 # Override with the SSH_PORT env var if needed.
 ENV SSH_PORT=1337
-EXPOSE 1337
+ENV HTTP_PORT=8080
+EXPOSE 1337 8080
 
 ENTRYPOINT ["./entrypoint.sh"]

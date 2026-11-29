@@ -3,3 +3,4 @@ services:
     build: .
     ports:
       - 1337:9999
+      - 8080:8080
